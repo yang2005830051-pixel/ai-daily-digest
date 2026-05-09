@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import feedparser, dotenv, yaml, httpx; print\\('OK'\\)\")",
+      "Bash(.venv/Scripts/python -c \"import feedparser, dotenv, yaml, httpx; print\\('OK'\\)\")",
+      "Bash(.venv/Scripts/python run_digest.py -v)",
+      "Bash(.venv/Scripts/python -c \"import httpx; print\\(httpx.__version__\\)\")",
+      "Bash(.venv/Scripts/python -c \"import requests; print\\(requests.__version__\\)\")",
+      "Bash(.venv/Scripts/pip install *)",
+      "Bash(reg query *)",
+      "Bash(.venv/Scripts/python -c ' *)",
+      "Bash(netstat -ano)",
+      "Bash(findstr 7892)",
+      "Bash(tasklist *)",
+      "WebSearch",
+      "Bash(.venv/Scripts/python run_digest.py -v --days 3)",
+      "Bash(.venv/Scripts/python *)",
+      "Bash(findstr \"LISTENING\")",
+      "Bash(findstr \"127.0.0.1\")",
+      "Bash(curl -x http://127.0.0.1:7897 -k -s -w \"\\\\n%{http_code}\" https://api.mimo-v2.com/v1/models -H \"api-key: tp-sfca4cf2juub5bk12kg5aq2gci04bv95vy80g3o2g86ajuea\")",
+      "Bash(curl --http2 -x http://127.0.0.1:7897 -k -s -w \"\\\\n%{http_code}\" https://api.mimo-v2.com/v1/models -H \"api-key: tp-sfca4cf2juub5bk12kg5aq2gci04bv95vy80g3o2g86ajuea\")",
+      "WebFetch(domain:dev.mi.com)",
+      "Bash(curl -x http://127.0.0.1:7897 -k -s -w \"%{http_code}\" https://huggingface.co/blog/feed.xml)",
+      "Bash(curl -x http://127.0.0.1:7897 -k -s -w \"%{http_code}\" https://blog.google/technology/ai/rss/)",
+      "Bash(curl -k -s -o /dev/null -w \"%{http_code}\" --max-time 10 https://openai.com/blog/rss/)",
+      "Bash(curl -k -s -o /dev/null -w \"%{http_code}\" --max-time 10 https://huggingface.co/blog/feed.xml)",
+      "Bash(curl -k -s -o /dev/null -w \"%{http_code}\" --max-time 10 https://blog.google/technology/ai/rss/)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
